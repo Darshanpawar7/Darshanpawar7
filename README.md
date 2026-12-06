@@ -198,6 +198,20 @@ Creating technology and stories that inspire millions
 <br/>
 
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Darshan's GitHub Stats](assets/github-stats.svg)
+
+![Top Languages](assets/top-languages.svg)
+
+![GitHub Streak](assets/github-streak.svg)
+
+</div>
+
+<br/>
+
 ## 💭 Random Dev Quote
 
 <div align="center">
