@@ -85,23 +85,59 @@ def language_totals(repos):
 
 
 def contribution_days():
+    if not TOKEN:
+        raise RuntimeError("GITHUB_TOKEN is required to read the public contribution calendar.")
     start = TODAY - timedelta(days=365)
-    url = (
-        f"https://github.com/users/{quote(USER)}/contributions"
-        f"?from={start.isoformat()}&to={TODAY.isoformat()}"
+    query = """
+    query ContributionCalendar($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    variables = {
+        "login": USER,
+        "from": f"{start.isoformat()}T00:00:00Z",
+        "to": f"{TODAY.isoformat()}T23:59:59Z",
+    }
+    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    request = Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "Content-Type": "application/json",
+            "User-Agent": "profile-readme-stats-generator",
+        },
     )
-    markup = read_url(url).decode("utf-8", errors="replace")
+    try:
+        with urlopen(request, timeout=30) as response:
+            result = json.loads(response.read().decode("utf-8"))
+    except (HTTPError, URLError) as exc:
+        raise RuntimeError(f"Could not fetch the GitHub contribution calendar: {exc}") from exc
+    if result.get("errors"):
+        raise RuntimeError(f"GitHub GraphQL rejected the contribution query: {result['errors']}")
+    user = (result.get("data") or {}).get("user")
+    if not user:
+        raise RuntimeError(f"GitHub returned no contribution data for {USER}.")
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
     days = []
-    for tag in re.findall(r"<[^>]+>", markup):
-        date_match = re.search(r'\bdata-date="(\d{4}-\d{2}-\d{2})"', tag)
-        count_match = re.search(r'\bdata-count="(\d+)"', tag)
-        if date_match and count_match:
-            days.append((date_match.group(1), int(count_match.group(1))))
+    for week in weeks:
+        for day in week["contributionDays"]:
+            days.append((day["date"], int(day["contributionCount"])))
     days.sort()
     if not days:
-        raise RuntimeError("Could not read dates from the GitHub contribution graph.")
+        raise RuntimeError("GitHub returned an empty contribution calendar.")
     return days
-
 
 def streak_values(days):
     counts = [count for _, count in days]
