@@ -164,7 +164,7 @@ def stats_svg(profile, repos):
 
 def languages_svg(languages):
     ranked = sorted(languages.items(), key=lambda item: item[1], reverse=True)[:6]
-    total = sum(size for _, size in ranked)
+    total = sum(languages.values())
     lines = svg_open("Top Languages", "Most used programming languages across public repositories.", 250)
     if not ranked or total == 0:
         lines.append(f'<text x="250" y="125" text-anchor="middle" fill="{MUTED}" font-family="Segoe UI, Arial, sans-serif" font-size="14">No public language data found</text>')
