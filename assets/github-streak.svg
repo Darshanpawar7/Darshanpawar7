@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="180" viewBox="0 0 500 180" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub Streak</title>
-  <desc id="desc">Contribution streak is being generated.</desc>
-  <rect x="1" y="1" width="498" height="178" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <text x="28" y="42" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">GitHub Streak</text>
-  <line x1="28" y1="57" x2="472" y2="57" stroke="#30363d"/>
-  <text x="250" y="104" text-anchor="middle" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="15">Contribution streak is being generated.</text>
-  <text x="250" y="145" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12">Generated daily from public GitHub data</text>
+<title id="title">GitHub Streak</title>
+<desc id="desc">Public contributions and consecutive contribution days in the last year.</desc>
+<rect x="1" y="1" width="498" height="178" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<text x="28" y="39" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">GitHub Streak</text>
+<line x1="28" y1="54" x2="472" y2="54" stroke="#30363d"/>
+<text x="30" y="91" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">CONTRIBUTIONS (1 YEAR)</text>
+<text x="30" y="125" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">4,151</text>
+<text x="185" y="91" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">CURRENT STREAK</text>
+<text x="185" y="125" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">10 days</text>
+<text x="340" y="91" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">LONGEST STREAK (1 YEAR)</text>
+<text x="340" y="125" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">28 days</text>
+<text x="470" y="163" text-anchor="end" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="10">Public activity · Updated 2026-12-06 UTC</text>
 </svg>
