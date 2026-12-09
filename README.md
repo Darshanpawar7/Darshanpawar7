@@ -203,25 +203,14 @@ const darshan = {
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="assets/github-stats.svg" alt="Darshan's GitHub stats" width="48.8%"/>&nbsp;
+  <img src="assets/top-languages.svg" alt="Top languages" width="48.8%"/>
+</p>
 
-![Darshan's GitHub Stats](assets/github-stats.svg)
-
-![Top Languages](assets/top-languages.svg)
-
-![GitHub Streak](assets/github-streak.svg)
-
-</div>
-
-<br/>
-
-## 💭 Random Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
+<p align="center">
+  <img src="assets/github-streak.svg" alt="Contribution streak" width="98.6%"/>
+</p>
 
 <br/>
 
