@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/update-github-stats.yml"
       - "scripts/generate_github_stats.py"
+      - "scripts/update_open_source_count.py"
   schedule:
     - cron: "15 0 * * *"
   workflow_dispatch:
@@ -31,14 +32,19 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_github_stats.py
 
+      - name: Update open-source count in README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_open_source_count.py
+
       - name: Commit updated cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-stats.svg assets/top-languages.svg assets/github-streak.svg
+          git add assets/github-stats.svg assets/top-languages.svg assets/github-streak.svg README.md
           if git diff --cached --quiet; then
             echo "Stats cards are already up to date."
             exit 0
           fi
-          git commit -m "Update GitHub stats cards"
+          git commit -m "Update GitHub stats"
           git push
