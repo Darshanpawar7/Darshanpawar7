@@ -194,8 +194,8 @@ ICONS = {
     "star": '<path d="M8 1.4l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2l-3.8 2 .7-4.3-3.1-3 4.3-.6z" stroke-linejoin="round"/>',
     "fork": '<circle cx="4" cy="3.2" r="1.8"/><circle cx="12" cy="3.2" r="1.8"/><circle cx="8" cy="12.8" r="1.8"/>'
             '<path d="M4 5v1.4a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2V5M8 8.4V11"/>',
-    "people": '<circle cx="6" cy="5" r="2.6"/><path d="M1.6 14.2c.4-2.6 2.2-4.2 4.4-4.2s4 1.6 4.4 4.2"/>'
-              '<circle cx="11.6" cy="5.6" r="2"/><path d="M11.4 9.9c1.8.2 3 1.6 3.2 3.6"/>',
+    "pull": '<circle cx="4" cy="3.2" r="1.8"/><circle cx="4" cy="12.8" r="1.8"/><circle cx="12" cy="12.8" r="1.8"/>'
+            '<path d="M4 5v6M12 11V6.4a2 2 0 0 0-2-2H7.2M8.9 2.6L7.2 4.4l1.7 1.8" stroke-linejoin="round"/>',
     "calendar": '<rect x="2" y="3" width="12" height="11" rx="1.8"/><path d="M2 6.6h12M5.2 1.6v2.8M10.8 1.6v2.8"/>',
     "trophy": '<path d="M5 2h6v3.6a3 3 0 0 1-6 0zM5 3.2H2.8v.9A2.2 2.2 0 0 0 5 6.3M11 3.2h2.2v.9A2.2 2.2 0 0 1 11 6.3'
               'M8 8.6v2.6M5.4 14h5.2M6.4 11.2h3.2V14H6.4z" stroke-linejoin="round"/>',
@@ -249,18 +249,27 @@ def format_number(value):
     return f"{value:,}"
 
 
-def stats_svg(profile, repos):
+def pull_requests_raised():
+    """Count every public pull request the user has opened, in any repository."""
+    query = quote(f"type:pr author:{USER} is:public")
+    result = get_json(f"{API}/search/issues?q={query}&per_page=1")
+    if "total_count" not in result:
+        raise RuntimeError("GitHub search did not return a pull request count.")
+    return int(result["total_count"])
+
+
+def stats_svg(repos, pull_requests):
     stars = sum(int(repo.get("stargazers_count", 0)) for repo in repos)
     forks = sum(int(repo.get("forks_count", 0)) for repo in repos)
     values = [
         ("repo", "PUBLIC REPOS", format_number(len(repos))),
         ("star", "STARS EARNED", format_number(stars)),
         ("fork", "FORKS", format_number(forks)),
-        ("people", "FOLLOWERS", format_number(int(profile.get("followers", 0)))),
+        ("pull", "PRS RAISED", format_number(pull_requests)),
     ]
     height, gap = 214, 12
     tile_w, tile_h = (HALF_WIDTH - 2 * PAD - gap) / 2, 60
-    lines = card_open(HALF_WIDTH, height, "GitHub Stats", "Public repository, star, fork and follower totals.")
+    lines = card_open(HALF_WIDTH, height, "GitHub Stats", "Public repository, star, fork and pull request totals.")
     for index, (name, label, value) in enumerate(values):
         x = PAD + (index % 2) * (tile_w + gap)
         y = 64 + (index // 2) * (tile_h + gap)
@@ -380,14 +389,14 @@ def streak_svg(days):
 
 
 def main():
-    profile = get_json(f"{API}/users/{quote(USER)}")
     repos = public_repositories()
+    pull_requests = pull_requests_raised()
     languages = language_totals(repos)
     days = contribution_days()
 
     os.makedirs("assets", exist_ok=True)
     outputs = {
-        "assets/github-stats.svg": stats_svg(profile, repos),
+        "assets/github-stats.svg": stats_svg(repos, pull_requests),
         "assets/top-languages.svg": languages_svg(languages),
         "assets/github-streak.svg": streak_svg(days),
     }
