@@ -186,12 +186,6 @@ const darshan = {
   </a>
 </p>
 
-<p>
-  <a href="https://instagram.com/darshanpawar_x">
-    <img src="https://img.shields.io/badge/Instagram-Main-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
-
 </div>
 
 <br/>
