@@ -4,9 +4,10 @@
 
 <div align="center">
   
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=650&lines=Full-Stack+Developer+%7C+IoT+Systems+Engineer;Building+Scalable+Real-Time+Platforms;6x+Hackathon+Awardee+%F0%9F%8F%86;Government+of+India+Ideathon+Winner;Let's+Build+Something+Impactful"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=650&lines=Full-Stack+Developer+%7C+IoT+Systems+Engineer;Open-Source+Contributor+%C2%B7+Kubernetes+%C2%B7+OpenSSF;6x+Hackathon+Awardee+%F0%9F%8F%86;Government+of+India+Ideathon+Winner;Building+Scalable+Real-Time+Platforms"/>
   
   <p>
+    <a href="https://darshanpawar7.github.io/"><img src="https://img.shields.io/badge/Website-darshanpawar7.github.io-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
     <a href="https://linkedin.com/in/darshanpawar7"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
     <a href="https://pesimens.app/"><img src="https://img.shields.io/badge/Live_PESIMENS-6C63FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
     <a href="https://sustainflow.netlify.app/"><img src="https://img.shields.io/badge/SustainFlow-Demo-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
@@ -24,26 +25,18 @@
 ## 🇮🇳 About Me
 ```typescript
 const darshan = {
-  location: "Bengaluru, India 🇮🇳",
-  education: "B.Tech CSE @ PES University (Expected 2028)",
-  currentlyLearning: ["Distributed Systems", "Stream Processing", "Cloud-Native Architecture"],
-  lookingFor: "Open-source collaborations & impactful products",
-  openTo: "New ideas, ambitious builds, and real-world deployments",
+  location:   "Bengaluru, India 🇮🇳",
+  education:  "B.Tech CSE @ PES University (2024 – 2028)",
+  role:       "Full-Stack & AI Engineer · IoT Systems Builder",
+  building:   "Scalable AI products & startup ventures 🚀",
+  openSource: "25 merged PRs in 9 projects · Kubernetes, OpenSSF, Plane, CARE",
+  learning:   ["Distributed Systems", "Stream Processing", "Cloud-Native"],
   askMeAbout: ["Real-Time Systems", "IoT", "Full Stack", "Applied AI"],
-  reachMe: "darshanpawarworks@gmail.com",
-  funFact: "I turn hardware sensors into cloud-scale platforms ⚡",
-  hobbies: ["Building", "Reading", "Problem Solving"]
-  
-* Creating Beyond Code: 
-Documentary & Cinematic Storytelling • Video Editing & Content Creation
-🎤 Vocalist • 🎸 Guitarist • 🪈 Flutist
-
-* Currently Building -
-Scalable AI Products & Startup Ventures
-
-* Vision -
-Creating technology and stories that inspire millions
-
+  lookingFor: ["Remote SWE internships", "Open-source collaborations"],
+  beyondCode: ["🎬 Documentaries & video", "🎤 Vocals", "🎸 Guitar", "🪈 Flute"],
+  funFact:    "I turn hardware sensors into cloud-scale platforms ⚡",
+  website:    "darshanpawar7.github.io",
+  vision:     "Technology and stories that inspire millions",
 };
 ```
 
@@ -63,7 +56,9 @@ Creating technology and stories that inspire millions
 | 🥈 | **2nd Place — HID Hackathon 2026** | PES University RR Campus · ₹50,000 prize · SpoofGuard |
 | 🥈 | **2nd Place — EmbedX Hackathon** | Xylem India · Embedded Innovation |
 | 🥈 | **2nd Place — VIT Chennai Case Study** | Business Innovation Competition |
-| 🥉 | **3rd Place — NITK Surathkal Ideathon** | NOVA Smart Automation |
+| 🥉 | **3rd Place — ARAMBH National Ideathon** | INCUB8 · NITK Surathkal · NOVA |
+| 🌍 | **Open-Source Contributor** | 25 merged PRs in 9 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Plane · CARE |
+| 🧑‍🏫 | **Mentor & Project Admin — GSSoC 2026** | PESIMENS · reviewed and merged 50+ contributor PRs |
 
 </div>
 
@@ -86,11 +81,14 @@ Creating technology and stories that inspire millions
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Isolation Forest](https://img.shields.io/badge/Isolation_Forest-111827?style=for-the-badge&logo=python&logoColor=white)
-![joblib](https://img.shields.io/badge/joblib-0A6D3F?style=for-the-badge&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -101,6 +99,8 @@ Creating technology and stories that inspire millions
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-2E6D9E?style=for-the-badge)
@@ -111,26 +111,24 @@ Creating technology and stories that inspire millions
 
 ### DevOps & Cloud
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
 
 ### IoT & Embedded
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![DHT22](https://img.shields.io/badge/DHT22-0F172A?style=for-the-badge)
-![RTClib](https://img.shields.io/badge/RTClib-111827?style=for-the-badge)
-![ESP32Servo](https://img.shields.io/badge/ESP32Servo-111827?style=for-the-badge)
 
 ### Security & Networking
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![SSL/TLS](https://img.shields.io/badge/SSL%2FTLS-0F172A?style=for-the-badge&logo=letsencrypt&logoColor=white)
-![TCP](https://img.shields.io/badge/TCP-0F172A?style=for-the-badge)
-![CORS](https://img.shields.io/badge/CORS-6B7280?style=for-the-badge)
 
 ### Tools
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
@@ -155,7 +153,9 @@ Creating technology and stories that inspire millions
 
 | Project | Description | Tech Stack | Links |
 |---------|-------------|------------|-------|
-| **🏢 PESIMENS** | Campus super-app with real-time features | React, Fastify, FastAPI, Supabase | [Live](https://pesimens.app) |
+| **🏢 PESIMENS** | Campus super-app: papers, placements, community & AI assistant | React, Fastify, FastAPI, Supabase | [Live](https://pesimens.app) |
+| **🟢 Greenlight** | CI agent that fixes failing builds in a sandbox and proves the fix | Python, Docker, LLM agents | [Repo](https://github.com/Darshanpawar7/greenlight) · [Demo](https://www.youtube.com/watch?v=UjWCKEOdcd0) |
+| **🏠 RentVasool** | Rent collection for PG owners, live with paying customers | Next.js, TypeScript, Supabase, Cloudflare | [Live](https://rentvasool.com) |
 | **💧 JalSetu** | Smart water ops platform with live telemetry | Node.js, PostGIS, MQTT, Socket.IO | [Demo](https://youtu.be/6h177XYwRX8?si=LWzIVPNuzODiMuiL) |
 | **🌊 SustainFlow** | IoT leak detection + live dashboard | ESP32, Supabase, React | [Live](https://sustainflow.netlify.app) |
 | **🤖 AquaMind AI** | Serverless anomaly detection | FastAPI, scikit-learn, AWS | [Repo](https://github.com/Darshanpawar7/AquaMindAI) |
@@ -175,6 +175,9 @@ Creating technology and stories that inspire millions
 <div align="center">
 
 <p>
+  <a href="https://darshanpawar7.github.io/">
+    <img src="https://img.shields.io/badge/Website-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
   <a href="https://linkedin.com/in/darshanpawar7">
     <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
