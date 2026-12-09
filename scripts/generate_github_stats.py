@@ -186,9 +186,6 @@ STYLE = f"""<style>
   .small {{ font-size: 10.5px; fill: {MUTED}; }}
   .big {{ font-size: 30px; font-weight: 700; fill: {TEXT}; }}
   .caption {{ font-size: 13px; font-weight: 600; fill: {TEXT}; }}
-  .fade {{ animation: fade 0.7s ease-out both; }}
-  @keyframes fade {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}
-  @media (prefers-reduced-motion: reduce) {{ .fade {{ animation: none; }} }}
 </style>"""
 
 # Small line icons drawn in a 16x16 box.
@@ -268,7 +265,7 @@ def stats_svg(profile, repos):
         x = PAD + (index % 2) * (tile_w + gap)
         y = 64 + (index // 2) * (tile_h + gap)
         delay = 0.1 + index * 0.12
-        lines.append(f'<g class="fade" style="animation-delay:{delay:.2f}s">')
+        lines.append(f'<g>')
         lines.append(f'<rect x="{x:.1f}" y="{y}" width="{tile_w:.1f}" height="{tile_h}" rx="11" fill="{TILE}" stroke="{TILE_BORDER}"/>')
         lines.append(f'<circle cx="{x + 30:.1f}" cy="{y + 30}" r="16" fill="{ACCENT}" fill-opacity="0.12"/>')
         lines.append(icon(name, x + 30, y + 30))
@@ -290,7 +287,7 @@ def languages_svg(languages):
 
     bar_x, bar_y, bar_w, bar_h = PAD, 66, HALF_WIDTH - 2 * PAD, 10
     lines.append(f'<clipPath id="bar"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5"/></clipPath>')
-    lines.append(f'<g clip-path="url(#bar)" class="fade" style="animation-delay:0.1s">')
+    lines.append(f'<g clip-path="url(#bar)">')
     lines.append(f'<rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="{BORDER}"/>')
     cursor = bar_x
     for name, size in ranked:
@@ -307,7 +304,7 @@ def languages_svg(languages):
         y = 112 + (index // 2) * 34
         color = LANGUAGE_COLORS.get(name, MUTED)
         delay = 0.25 + index * 0.08
-        lines.append(f'<g class="fade" style="animation-delay:{delay:.2f}s">')
+        lines.append(f'<g>')
         lines.append(f'<circle cx="{x + 5}" cy="{y - 4}" r="5" fill="{color}"/>')
         lines.append(f'<text x="{x + 18}" y="{y}" class="name">{escape(name)}</text>')
         lines.append(f'<text x="{x + column_w:.1f}" y="{y}" text-anchor="end" class="pct">{size * 100 / total:.1f}%</text>')
@@ -333,7 +330,7 @@ def sparkline(days, x0, y_top, width, height):
         '<linearGradient id="area" x1="0" y1="0" x2="0" y2="1">'
         f'<stop offset="0" stop-color="{ACCENT}" stop-opacity="0.35"/>'
         f'<stop offset="1" stop-color="{ACCENT}" stop-opacity="0"/></linearGradient>',
-        '<g class="fade" style="animation-delay:0.5s">',
+        '<g>',
         f'<polygon points="{area}" fill="url(#area)"/>',
         f'<polyline points="{line}" fill="none" stroke="url(#accent)" stroke-width="1.8" stroke-linejoin="round"/>',
         f'<text x="{x0}" y="{y_top + height + 16}" class="small">12 months ago</text>',
@@ -352,14 +349,14 @@ def streak_svg(days):
     for x in (third, 2 * third):
         lines.append(f'<line x1="{x:.1f}" y1="72" x2="{x:.1f}" y2="168" stroke="{TILE_BORDER}"/>')
 
-    lines.append('<g class="fade" style="animation-delay:0.1s">')
+    lines.append('<g>')
     lines.append(icon("calendar", left, 80, ACCENT, 1.1))
     lines.append(f'<text x="{left:.1f}" y="130" text-anchor="middle" class="big">{format_number(total)}</text>')
     lines.append(f'<text x="{left:.1f}" y="154" text-anchor="middle" class="caption">Total Contributions</text>')
     lines.append(f'<text x="{left:.1f}" y="172" text-anchor="middle" class="small">Last 12 months</text>')
     lines.append("</g>")
 
-    lines.append('<g class="fade" style="animation-delay:0.25s">')
+    lines.append('<g>')
     lines.append(f'<circle cx="{middle:.1f}" cy="112" r="40" fill="none" stroke="url(#accent)" stroke-width="5"/>')
     lines.append(f'<circle cx="{middle:.1f}" cy="72" r="13" fill="#141a22"/>')
     lines.append(f'<g transform="translate({middle - 9:.1f} 62) scale(1.15)"><path d="{FLAME_PATH}" fill="{FLAME}"/></g>')
@@ -370,7 +367,7 @@ def streak_svg(days):
                  f'{plural_days(current)} in a row</text>')
     lines.append("</g>")
 
-    lines.append('<g class="fade" style="animation-delay:0.4s">')
+    lines.append('<g>')
     lines.append(icon("trophy", right, 80, ACCENT_2, 1.1))
     lines.append(f'<text x="{right:.1f}" y="130" text-anchor="middle" class="big">{longest}</text>')
     lines.append(f'<text x="{right:.1f}" y="154" text-anchor="middle" class="caption">Longest Streak</text>')

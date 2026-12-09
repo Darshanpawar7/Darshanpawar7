@@ -17,16 +17,13 @@
   .small { font-size: 10.5px; fill: #8b949e; }
   .big { font-size: 30px; font-weight: 700; fill: #e6edf3; }
   .caption { font-size: 13px; font-weight: 600; fill: #e6edf3; }
-  .fade { animation: fade 0.7s ease-out both; }
-  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .fade { animation: none; } }
 </style>
 <rect x="0.5" y="0.5" width="419" height="213" rx="16" fill="url(#bg)" stroke="#30363d"/>
 <rect x="0" y="0" width="420" height="3" fill="url(#accent)" clip-path="url(#card)"/>
 <text x="28" y="42" class="title" fill="url(#accent)">Top Languages</text>
 <text x="392" y="42" text-anchor="end" class="small">Updated 9 Dec 2026</text>
 <clipPath id="bar"><rect x="28" y="66" width="364" height="10" rx="5"/></clipPath>
-<g clip-path="url(#bar)" class="fade" style="animation-delay:0.1s">
+<g clip-path="url(#bar)">
 <rect x="28" y="66" width="364" height="10" fill="#30363d"/>
 <rect x="28.00" y="66" width="97.88" height="10" fill="#3572A5"/>
 <rect x="124.88" y="66" width="1.5" height="10" fill="#0d1117"/>
@@ -41,32 +38,32 @@
 <rect x="342.17" y="66" width="16.52" height="10" fill="#563d7c"/>
 <rect x="357.68" y="66" width="1.5" height="10" fill="#0d1117"/>
 </g>
-<g class="fade" style="animation-delay:0.25s">
+<g>
 <circle cx="33.0" cy="108" r="5" fill="#3572A5"/>
 <text x="46.0" y="112" class="name">Python</text>
 <text x="198.0" y="112" text-anchor="end" class="pct">26.9%</text>
 </g>
-<g class="fade" style="animation-delay:0.33s">
+<g>
 <circle cx="227.0" cy="108" r="5" fill="#3178c6"/>
 <text x="240.0" y="112" class="name">TypeScript</text>
 <text x="392.0" y="112" text-anchor="end" class="pct">25.3%</text>
 </g>
-<g class="fade" style="animation-delay:0.41s">
+<g>
 <circle cx="33.0" cy="142" r="5" fill="#f1e05a"/>
 <text x="46.0" y="146" class="name">JavaScript</text>
 <text x="198.0" y="146" text-anchor="end" class="pct">20.5%</text>
 </g>
-<g class="fade" style="animation-delay:0.49s">
+<g>
 <circle cx="227.0" cy="142" r="5" fill="#e34c26"/>
 <text x="240.0" y="146" class="name">HTML</text>
 <text x="392.0" y="146" text-anchor="end" class="pct">9.0%</text>
 </g>
-<g class="fade" style="animation-delay:0.57s">
+<g>
 <circle cx="33.0" cy="176" r="5" fill="#f34b7d"/>
 <text x="46.0" y="180" class="name">C++</text>
 <text x="198.0" y="180" text-anchor="end" class="pct">4.7%</text>
 </g>
-<g class="fade" style="animation-delay:0.65s">
+<g>
 <circle cx="227.0" cy="176" r="5" fill="#563d7c"/>
 <text x="240.0" y="180" class="name">CSS</text>
 <text x="392.0" y="180" text-anchor="end" class="pct">4.5%</text>
