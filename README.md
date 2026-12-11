@@ -24,7 +24,7 @@ const darshan = {
   education:  "B.Tech CSE @ PES University (2024 – 2028)",
   role:       "Full-Stack & AI Engineer · IoT Systems Builder",
   building:   "Scalable AI products & startup ventures 🚀",
-  openSource: "26 merged PRs in 9 projects · Kubernetes, OpenSSF, Plane, CARE",
+  openSource: "29 merged PRs in 9 projects · Kubernetes, OpenSSF, Plane, CARE",
   learning:   ["Distributed Systems", "Stream Processing", "Cloud-Native"],
   askMeAbout: ["Real-Time Systems", "IoT", "Full Stack", "Applied AI"],
   lookingFor: ["Remote SWE internships", "Open-source collaborations"],
@@ -50,7 +50,7 @@ const darshan = {
 | 🥈 | **2nd Place — EmbedX Hackathon** | Xylem India · Embedded Innovation |
 | 🥈 | **2nd Place — VIT Chennai Case Study** | Business Innovation Competition |
 | 🥉 | **3rd Place — ARAMBH National Ideathon** | INCUB8 · NITK Surathkal · NOVA |
-| 🌍 | **Open-Source Contributor** | 26 merged PRs in 9 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Plane · CARE |
+| 🌍 | **Open-Source Contributor** | 29 merged PRs in 9 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Plane · CARE |
 | 🧑‍🏫 | **Mentor & Project Admin — GSSoC 2026** | PESIMENS · reviewed and merged 50+ contributor PRs |
 
 </div>
