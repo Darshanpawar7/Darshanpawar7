@@ -24,7 +24,7 @@ const darshan = {
   education:  "B.Tech CSE @ PES University (2024 – 2028)",
   role:       "Full-Stack & AI Engineer · IoT Systems Builder",
   building:   "Scalable AI products & startup ventures 🚀",
-  openSource: "29 merged PRs in 9 projects · Kubernetes, OpenSSF, Plane, CARE",
+  openSource: "38 merged PRs in 10 projects · Kubernetes, OpenSSF, Plane, CARE, Catrobat",
   learning:   ["Distributed Systems", "Stream Processing", "Cloud-Native"],
   askMeAbout: ["Real-Time Systems", "IoT", "Full Stack", "Applied AI"],
   lookingFor: ["Remote SWE internships", "Open-source collaborations"],
@@ -48,9 +48,9 @@ const darshan = {
 | 🎤 | **Winner — Cultural Fest** | JK College of Commerce · Team Lead |
 | 🥈 | **2nd Place — HID Hackathon 2026** | PES University RR Campus · ₹50,000 prize · SpoofGuard |
 | 🥈 | **2nd Place — EmbedX Hackathon** | Xylem India · Embedded Innovation |
-| 🥈 | **2nd Place — VIT Chennai Case Study** | Business Innovation Competition |
+| 🥈 | **2nd&nbsp;Place&nbsp;—&nbsp;VIT&nbsp;Chennai&nbsp;Case&nbsp;Study** | Business Innovation Competition |
 | 🥉 | **3rd Place — ARAMBH National Ideathon** | INCUB8 · NITK Surathkal · NOVA |
-| 🌍 | **Open-Source Contributor** | 29 merged PRs in 9 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Plane · CARE |
+| 🌍 | **Open-Source Contributor** | 38 merged PRs in 10 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Plane · CARE · Catrobat |
 | 🧑‍🏫 | **Mentor & Project Admin — GSSoC 2026** | PESIMENS · reviewed and merged 50+ contributor PRs |
 
 </div>
@@ -70,6 +70,7 @@ const darshan = {
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 </td></tr>
 <tr><td align="center"><b>AI/ML &amp; Data Science</b></td><td>
@@ -101,6 +102,8 @@ const darshan = {
   <img src="https://img.shields.io/badge/Django_REST-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
   <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify"/>
+  <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony"/>
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
   <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/PostGIS-2E6D9E?style=for-the-badge" alt="PostGIS"/>
@@ -121,7 +124,7 @@ const darshan = {
   <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"/>
 </td></tr>
-<tr><td align="center"><b>IoT &amp; Embedded</b></td><td>
+<tr><td align="center"><b>IoT&nbsp;&amp;&nbsp;Embedded</b></td><td>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge" alt="ESP32"/>
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge" alt="MQTT"/>
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino"/>
@@ -137,6 +140,7 @@ const darshan = {
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright"/>
   <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook"/>
   <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit"/>
+  <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit"/>
 </td></tr>
 <tr><td align="center"><b>Tools</b></td><td>
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/>
