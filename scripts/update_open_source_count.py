@@ -7,8 +7,9 @@ projects, then rewrites every "N merged PRs in M projects" phrase in README.md.
 Rules:
 - A project is a repository owner (organisation), so two repositories of the
   same organisation count once.
-- Only repositories with at least MIN_STARS stars count, which leaves out class,
-  team and personal repositories.
+- A repository counts if it has at least MIN_STARS stars, or if another
+  repository of the same organisation does. That leaves out class, team and
+  personal repositories.
 - If GitHub can't be read, or the new numbers are lower than the current ones
   (merged pull requests never disappear, so that means a bad read), the README
   is left as it is.
@@ -58,14 +59,26 @@ def merged_pull_requests():
         page += 1
 
 
+def is_established(repo_url):
+    repo = get_json(repo_url)
+    if repo["stargazers_count"] >= MIN_STARS:
+        return True
+    owner = repo["owner"]
+    if owner["type"] != "Organization":
+        return False
+    query = quote(f"user:{owner['login']} stars:>={MIN_STARS}")
+    found = get_json(f"{API}/search/repositories?q={query}&per_page=1")
+    return found["total_count"] > 0
+
+
 def count_contributions(items):
-    stars = {}
+    established = {}
     merged, owners = 0, set()
     for item in items:
         repo_url = item["repository_url"]
-        if repo_url not in stars:
-            stars[repo_url] = get_json(repo_url).get("stargazers_count", 0)
-        if stars[repo_url] < MIN_STARS:
+        if repo_url not in established:
+            established[repo_url] = is_established(repo_url)
+        if not established[repo_url]:
             continue
         merged += 1
         owners.add(repo_url.rstrip("/").split("/")[-2].lower())
