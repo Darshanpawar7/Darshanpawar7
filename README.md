@@ -24,7 +24,7 @@ const darshan = {
   education:  "B.Tech CSE @ PES University (2024 – 2028)",
   role:       "Full-Stack & AI Engineer · IoT Systems Builder",
   building:   "Scalable AI products & startup ventures 🚀",
-  openSource: "51 merged PRs in 13 projects · Kubernetes, OpenSSF, Plane, CARE, Catrobat",
+  openSource: "51 merged PRs in 13 projects · Kubernetes, OpenSSF, Apache, Meshery, Plane, CARE, Catrobat",
   learning:   ["Distributed Systems", "Stream Processing", "Cloud-Native"],
   askMeAbout: ["Real-Time Systems", "IoT", "Full Stack", "Applied AI"],
   lookingFor: ["Remote SWE internships", "Open-source collaborations"],
@@ -50,7 +50,7 @@ const darshan = {
 | 🥈 | **2nd Place — EmbedX Hackathon** | Xylem India · Embedded Innovation |
 | 🥈 | **2nd&nbsp;Place&nbsp;—&nbsp;VIT&nbsp;Chennai&nbsp;Case&nbsp;Study** | Business Innovation Competition |
 | 🥉 | **3rd Place — ARAMBH National Ideathon** | INCUB8 · NITK Surathkal · NOVA |
-| 🌍 | **Open-Source Contributor** | 51 merged PRs in 13 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Plane · CARE · Catrobat |
+| 🌍 | **Open-Source Contributor** | 51 merged PRs in 13 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Apache Fineract · Meshery · Plane · CARE · Catrobat |
 | 🧑‍🏫 | **Mentor & Project Admin — GSSoC 2026** | PESIMENS · reviewed and merged 50+ contributor PRs |
 
 </div>
@@ -116,6 +116,7 @@ const darshan = {
 <tr><td align="center"><b>DevOps &amp; Cloud</b></td><td>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
