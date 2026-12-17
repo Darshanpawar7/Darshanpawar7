@@ -50,7 +50,7 @@ const darshan = {
 | 🥈 | **2nd Place — EmbedX Hackathon** | Xylem India · Embedded Innovation |
 | 🥈 | **2nd&nbsp;Place&nbsp;—&nbsp;VIT&nbsp;Chennai&nbsp;Case&nbsp;Study** | Business Innovation Competition |
 | 🥉 | **3rd Place — ARAMBH National Ideathon** | INCUB8 · NITK Surathkal · NOVA |
-| 🌍 | **Open-Source Contributor** | 58 merged PRs in 14 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Apache Fineract · Meshery · Plane · CARE · Catrobat |
+| 🌍 | **Open-Source Contributor** | 58 merged PRs in 14 projects · Kubernetes Headlamp · OpenSSF cve-bin-tool · Apache Fineract · Meshery · OpenKruise · Plane · CARE · Catrobat |
 | 🧑‍🏫 | **Mentor & Project Admin — GSSoC 2026** | PESIMENS · reviewed and merged 50+ contributor PRs |
 
 </div>
