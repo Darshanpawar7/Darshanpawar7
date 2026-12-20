@@ -147,6 +147,7 @@ const darshan = {
   <img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit"/>
   <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito"/>
   <img src="https://img.shields.io/badge/Gomega-00A29C?style=for-the-badge&logo=go&logoColor=white" alt="Gomega"/>
+  <img src="https://img.shields.io/badge/Testify-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Testify"/>
   <img src="https://img.shields.io/badge/XCTest-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="XCTest"/>
   <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber"/>
 </td></tr>
