@@ -113,6 +113,7 @@ const darshan = {
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
   <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazon-dynamodb&logoColor=white" alt="DynamoDB"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/GORM-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="GORM"/>
 </td></tr>
 <tr><td align="center"><b>DevOps &amp; Cloud</b></td><td>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
@@ -148,6 +149,7 @@ const darshan = {
   <img src="https://img.shields.io/badge/Mockito-78A641?style=for-the-badge" alt="Mockito"/>
   <img src="https://img.shields.io/badge/Gomega-00A29C?style=for-the-badge&logo=go&logoColor=white" alt="Gomega"/>
   <img src="https://img.shields.io/badge/Testify-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Testify"/>
+  <img src="https://img.shields.io/badge/httpmock-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="httpmock"/>
   <img src="https://img.shields.io/badge/XCTest-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="XCTest"/>
   <img src="https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white" alt="Cucumber"/>
 </td></tr>
