@@ -21,51 +21,51 @@
 <rect x="0.5" y="0.5" width="419" height="213" rx="16" fill="url(#bg)" stroke="#30363d"/>
 <rect x="0" y="0" width="420" height="3" fill="url(#accent)" clip-path="url(#card)"/>
 <text x="28" y="42" class="title" fill="url(#accent)">Top Languages</text>
-<text x="392" y="42" text-anchor="end" class="small">Updated 22 Dec 2026</text>
+<text x="392" y="42" text-anchor="end" class="small">Updated 23 Dec 2026</text>
 <clipPath id="bar"><rect x="28" y="66" width="364" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)">
 <rect x="28" y="66" width="364" height="10" fill="#30363d"/>
-<rect x="28.00" y="66" width="94.50" height="10" fill="#3572A5"/>
-<rect x="121.50" y="66" width="1.5" height="10" fill="#0d1117"/>
-<rect x="122.50" y="66" width="88.81" height="10" fill="#3178c6"/>
-<rect x="210.31" y="66" width="1.5" height="10" fill="#0d1117"/>
-<rect x="211.31" y="66" width="80.45" height="10" fill="#f1e05a"/>
-<rect x="290.76" y="66" width="1.5" height="10" fill="#0d1117"/>
-<rect x="291.76" y="66" width="32.10" height="10" fill="#e34c26"/>
-<rect x="322.87" y="66" width="1.5" height="10" fill="#0d1117"/>
-<rect x="323.87" y="66" width="19.60" height="10" fill="#563d7c"/>
-<rect x="342.47" y="66" width="1.5" height="10" fill="#0d1117"/>
-<rect x="343.47" y="66" width="16.37" height="10" fill="#f34b7d"/>
-<rect x="358.83" y="66" width="1.5" height="10" fill="#0d1117"/>
+<rect x="28.00" y="66" width="91.60" height="10" fill="#3572A5"/>
+<rect x="118.60" y="66" width="1.5" height="10" fill="#0d1117"/>
+<rect x="119.60" y="66" width="85.85" height="10" fill="#3178c6"/>
+<rect x="204.45" y="66" width="1.5" height="10" fill="#0d1117"/>
+<rect x="205.45" y="66" width="77.77" height="10" fill="#f1e05a"/>
+<rect x="282.22" y="66" width="1.5" height="10" fill="#0d1117"/>
+<rect x="283.22" y="66" width="42.92" height="10" fill="#e34c26"/>
+<rect x="325.14" y="66" width="1.5" height="10" fill="#0d1117"/>
+<rect x="326.14" y="66" width="18.94" height="10" fill="#563d7c"/>
+<rect x="344.08" y="66" width="1.5" height="10" fill="#0d1117"/>
+<rect x="345.08" y="66" width="15.82" height="10" fill="#f34b7d"/>
+<rect x="359.91" y="66" width="1.5" height="10" fill="#0d1117"/>
 </g>
 <g>
 <circle cx="33.0" cy="108" r="5" fill="#3572A5"/>
 <text x="46.0" y="112" class="name">Python</text>
-<text x="198.0" y="112" text-anchor="end" class="pct">26.0%</text>
+<text x="198.0" y="112" text-anchor="end" class="pct">25.2%</text>
 </g>
 <g>
 <circle cx="227.0" cy="108" r="5" fill="#3178c6"/>
 <text x="240.0" y="112" class="name">TypeScript</text>
-<text x="392.0" y="112" text-anchor="end" class="pct">24.4%</text>
+<text x="392.0" y="112" text-anchor="end" class="pct">23.6%</text>
 </g>
 <g>
 <circle cx="33.0" cy="142" r="5" fill="#f1e05a"/>
 <text x="46.0" y="146" class="name">JavaScript</text>
-<text x="198.0" y="146" text-anchor="end" class="pct">22.1%</text>
+<text x="198.0" y="146" text-anchor="end" class="pct">21.4%</text>
 </g>
 <g>
 <circle cx="227.0" cy="142" r="5" fill="#e34c26"/>
 <text x="240.0" y="146" class="name">HTML</text>
-<text x="392.0" y="146" text-anchor="end" class="pct">8.8%</text>
+<text x="392.0" y="146" text-anchor="end" class="pct">11.8%</text>
 </g>
 <g>
 <circle cx="33.0" cy="176" r="5" fill="#563d7c"/>
 <text x="46.0" y="180" class="name">CSS</text>
-<text x="198.0" y="180" text-anchor="end" class="pct">5.4%</text>
+<text x="198.0" y="180" text-anchor="end" class="pct">5.2%</text>
 </g>
 <g>
 <circle cx="227.0" cy="176" r="5" fill="#f34b7d"/>
 <text x="240.0" y="180" class="name">C++</text>
-<text x="392.0" y="180" text-anchor="end" class="pct">4.5%</text>
+<text x="392.0" y="180" text-anchor="end" class="pct">4.3%</text>
 </g>
 </svg>
